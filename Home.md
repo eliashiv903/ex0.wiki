@@ -2,4 +2,4 @@
 ## descreption
 
 Welcome to the project! Our project represents polynomials.
-In the project we represent monomers, polynomials, complex polynomials and more.
+In the project we represent monoms, polynomials, complex polynomials and more.
