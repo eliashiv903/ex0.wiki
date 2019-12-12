@@ -9,5 +9,5 @@ The main functions of the class:
 - **drawFunctions(json):** receives print data from the json file.
 
 #### Example of output of drawFunctions: 
-
+![](https://user-images.githubusercontent.com/58138902/70723430-8a426000-1d01-11ea-975c-7a24723db351.jpg)
 
