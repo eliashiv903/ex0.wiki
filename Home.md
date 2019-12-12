@@ -1,4 +1,4 @@
-# .![aaaaaa](https://user-images.githubusercontent.com/58138902/70710130-34f95500-1ce7-11ea-80e5-fcbd1507654d.jpg)
+![](https://user-images.githubusercontent.com/58138902/70725295-cdea9900-1d04-11ea-91f8-1cfc8eb876fb.jpg)
 ## descreption
 
 Welcome to the project! Our project represents polynomials.
