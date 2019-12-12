@@ -1,1 +1,1 @@
-![polynom] (https://polynom-group.ch/images/pictures/polynom-logo.png?w=340)
+![polynom](https://polynom-group.ch/images/pictures/polynom-logo.png?w=340)
