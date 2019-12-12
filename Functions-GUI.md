@@ -1,24 +1,13 @@
-### ComplexFunction class
-this class represent A collection of functions and operations on the functions.
-The Complex Function consists of an ArrayList of functions and an ArrayList of operations.
-In the ArrayList of operations the class saves the operation of both functions. The functions are saves in their ArrayList.
-the operations is: Plus, Times, Divid, Max, Min, Comp , None, Error. 
+### Functions_GUI class
+The class Functions_GUI contains an arraylist of functions.
+The class enable us to draw functions, save functions from files, create a function file and get data from json files.
+
+The main functions of the class:
+- **initFromFile:** gets a file and saves the functions inside the file in Functions_GUI.
+- **saveToFile:** creates a file and inserts its functions from the Functions_GUI.
+- **drawFunctions:** draws functions.
+- **drawFunctions(json):** receives print data from the json file.
+
+#### Example of output of drawFunctions: 
 
 
-
-
-Functions between operations when We know the value of x:
-- **plus:** calculate the value of adding between the two functions.
-- **mul:** calculate the value of multiplication between the two functions.
-- **div:** calculate the value of division between the two functions.
-- **max:** returns the value of the larger function between the two functions.
-- **min:** returns the value of the smaller function between the two functions.
-- **comp:** Calculate the value on the left and calculate it in the function on the right.
-- **left:** returns without the last function and last operation.
-- **right:** returns the last function.
-- **getop:** returns the last operation.
-
-Examples of exercises that can be solved in class:
-- **(1)**  plus(div(1+x,mul(mul(3.0+x,-2.0+x),-4.0+x)),2.0)
-- **(2)**  div(1+x,mul(mul(3.0+x,-2.0+x),-4.0+x))
-- **(3)**  max(1+x,right(plus(1.0+x,-2.0+x),-4.0+x))
