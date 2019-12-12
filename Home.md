@@ -13,4 +13,5 @@ for example, It is possible to draw the polynomial:
 ![](https://user-images.githubusercontent.com/58138902/70727022-a5b06980-1d07-11ea-8cd7-7b524f9438c0.jpg)
 
 ## main class in the project: Monom, Polynom, Function_GUI,Complex_Function
+notebook: The equal function that gets an object in all classes returns true if their shape is equal, and does not check that any x we ​​place will be equal.
 
