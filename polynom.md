@@ -16,5 +16,5 @@ The class polynom supports some functions like:
 - **copy:** this function getting a polynom and make a deep copy of it and returns the copy polynom
 - **derivative** this function is getting a polynom and derivative it.
 - **f** this function is getting an argument x calculate the polynom with that x.
-- **is equal:**  true if both polynoms are equal otherwise false.
+- **equal:**  true if both polynoms are equal otherwise false.
 - **is zero:**  true if the value of the polynom is 0.
