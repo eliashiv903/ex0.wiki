@@ -5,7 +5,6 @@ the operations is: Plus, Times, Divid, Max, Min, Comp , None, Error.
 
 
 
-
 The class ComplexFunction supports some functions like:
 - **plus:**
 - **mul:**
