@@ -12,5 +12,5 @@ The class monom supports some functions like:
 - **derivative:** doing the derivative  on the Monom.
 - **f(x):** The function value in x position.
 - **multiply:** Multiplication between monoms.
-- **is equal:** true if there equal, otherwise false.
+- ** equal:** true if there equal, otherwise false.
 - **is zero:** true if its the ZeroMonom ,otherwise false
