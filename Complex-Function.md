@@ -1,3 +1,12 @@
+### ComplexFunction class
+this class represent A collection of functions and operations on the functions.
+The Complex Function consists of an ArrayList of functions and an ArrayList of operations.
+In the ArrayList of operations the class saves the operation of both functions. The functions are saves in their ArrayList.
+the operations is: Plus, Times, Divid, Max, Min, Comp , None, Error. 
+
+
+
+
 Functions between operations when We know the value of x:
 - **plus:** calculate the value of adding between the two functions.
 - **mul:** calculate the value of multiplication between the two functions.
