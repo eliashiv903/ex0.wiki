@@ -8,6 +8,7 @@ the operations is: Plus, Times, Divid, Max, Min, Comp , None, Error.
 
 
 Functions between operations when We know the value of x:
+- **initfromstring:** Gets String and makes it a function. (To insert operation: Plus=plus, Times=mul, Divid=div, Min=min, Max=max, Comp=comp).
 - **plus:** calculate the value of adding between the two functions.
 - **mul:** calculate the value of multiplication between the two functions.
 - **div:** calculate the value of division between the two functions.
