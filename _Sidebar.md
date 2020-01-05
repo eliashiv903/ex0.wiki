@@ -1,7 +1,7 @@
 **wiki**
 
-* [Edgedata]( https://github.com/eliashiv903/Graph/wiki/Edgedata)
-* [Nodedata](https://github.com/eliashiv903/Graph/wiki/Nodedata)
-* [DGraph](https://github.com/eliashiv903/Graph/wiki/DGraph)
-* [GUI](https://github.com/eliashiv903/Graph/wiki/GUI)
-* [Graph_algo](https://github.com/eliashiv903/Graph/wiki/Graph_algo)
+* [Home](https://github.com/eliashiv903/ex0/wiki)
+* [Monom](https://github.com/eliashiv903/ex0/wiki/monom)
+* [Polynom](https://github.com/eliashiv903/ex0/wiki/polynom)
+* [ComplexFunction](https://github.com/eliashiv903/ex0/wiki/Complex-Function)
+* [Functions_GUI ](https://github.com/eliashiv903/ex0/wiki/Functions-GUI)
